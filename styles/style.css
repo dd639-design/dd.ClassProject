@@ -1,0 +1,105 @@
+/* DEVELOPER: Dhruvi Desai, IS117-xxx, Fall 2025 */
+
+/* General Body Styles */
+body {
+  background-color: #faf6f2;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header Logo */
+.header-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #8b4a2b;
+}
+
+.header-logo:hover {
+  color: #5c311a;
+}
+
+/* Navigation Styling */
+.nav-link {
+  color: #5c311a !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #8b4a2b !important;
+}
+
+/* Hero Section (Homepage) */
+.hero {
+  background-color: #fff3e6;
+  border-radius: 15px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 30px;
+  border: 2px solid #f0d6c1;
+}
+
+/* Homepage Cards */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: #8b4a2b;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  background-color: #8b4a2b;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer a {
+  color: #ffe4cf;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
+
+/* Recipe Page Images */
+.float-image {
+  float: right;
+  width: 250px;
+  margin: 0 0 15px 15px;
+  border-radius: 10px;
+}
+
+/* Clear float fix */
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Responsive Image */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media Query: Mobile Adjustments */
+@media screen and (max-width: 768px) {
+  .hero {
+    padding: 20px;
+  }
+
+  .float-image {
+    float: none;
+    display: block;
+    margin: 15px auto;
+  }
+
+  .header-logo {
+    font-size: 1.6rem;
+  }
+}

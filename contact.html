@@ -1,0 +1,96 @@
+<!-- DEVELOPER: Dhruvi Desai, IS117-xxx, Fall 2025 -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Eggless Bakes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="container py-3">
+    <div class="d-flex flex-wrap align-items-center justify-content-between">
+      <a href="index.html" class="header-logo text-decoration-none">Eggless Bakes</a>
+
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid p-0">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="recipes.html" id="recipesDropdown" data-bs-toggle="dropdown">
+                  Recipes
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="baked-treats.html">Baked Treats</a></li>
+                  <li><a class="dropdown-item" href="cakes.html">Cakes</a></li>
+                  <li><a class="dropdown-item" href="breads.html">Breads</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item"><a class="nav-link" href="tips.html">Tips & Substitutions</a></li>
+              <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="container pb-5">
+    <article>
+      <h2>Contact Us</h2>
+      <p>
+        We’d love to hear from you! Whether you have recipe questions, feedback,
+        or opportunities—including job offers to bake using the recipes featured on this website—
+        please reach out through the form below.
+      </p>
+
+      <form action="#" method="post" class="mb-4">
+        
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input id="name" name="name" class="form-control" type="text" placeholder="Your name">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input id="email" name="email" class="form-control" type="email" placeholder="you@example.com">
+        </div>
+
+        <div class="mb-3">
+          <label for="phone" class="form-label">Phone</label>
+          <input id="phone" name="phone" class="form-control" type="tel" placeholder="(123) 456-7890">
+        </div>
+
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea id="message" name="message" class="form-control" rows="5" placeholder="How can we help?"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </article>
+  </main>
+
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 Dhruvi Desai | <a href="terms.html" target="_blank">Terms of Service</a> |
+      <a href="privacy.html" target="_blank">Privacy Statement</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
